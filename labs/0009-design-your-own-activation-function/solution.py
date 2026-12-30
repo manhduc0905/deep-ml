@@ -17,7 +17,6 @@ def activation(x):
         - Must be deterministic
     '''
     # TODO: Implement your activation function
-    
-    result = np.maximum(0, x)  # Replace with your activation
-    
+    a = 0.01
+    result = np.where(x > 0, x, a * (np.exp(x) - 1))
     return result
